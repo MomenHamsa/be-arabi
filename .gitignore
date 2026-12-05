@@ -5,3 +5,6 @@
 
 # Ephemeral browser-audit artifacts (Lighthouse reports, screenshots, traces)
 audit/
+
+# Archived originals and unused media - kept locally, not published
+archive/

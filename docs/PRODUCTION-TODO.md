@@ -63,7 +63,7 @@ The schema that carries everything you asked for (before/after, maker + her stor
   `new → confirmed → packaging (maker) → ready_for_pickup → out_for_delivery → delivered`
   plus `cancelled` and `returned` branches.
 - [ ] **Auth + roles**: admin, maker (scoped to own products/orders via row-level security or role permissions), customer optional.
-- [ ] **File storage** for product images + an **image pipeline** (resize/compress to the web sizes on upload — replaces today's manual `products/pillow/web/` step; originals are 6–8 MB, that must never reach a visitor).
+- [ ] **File storage** for product images + an **image pipeline** (resize/compress to the web sizes on upload — replaces today's manual `products/sadu-pillow/web/` step; originals are 6–8 MB, that must never reach a visitor).
 - [ ] **API endpoints** the storefront needs: list products (with category filter), get product, create order, get order status by order number + phone.
 - [ ] **Backups**: automated daily DB backup + storage backup. Test a restore once.
 - [ ] **Notifications on new order**: to you (WhatsApp/email) and to the affected maker(s).

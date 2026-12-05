@@ -22,7 +22,7 @@ var HIND_PRODUCTS = {
     name: "وسادة السدو",
     price: 35,
     currency: "د.أ",
-    img: "products/pillow/web/1.jpg",
+    img: "products/sadu-pillow/web/sadu-pillow-handwoven-wool-cushion.jpg",
     url: "product.html?id=sadu-pillow"
   },
 
@@ -837,8 +837,8 @@ var HIND_STR = (HIND_LANG === "en") ? {
     try { pairs = JSON.parse(stage.getAttribute("data-pairs") || "null"); } catch (err) { pairs = null; }
     if (!pairs || !pairs.length) {
       pairs = [
-        ["Images/room-before-1.jpg", "Images/room-after-1.jpg"],
-        ["Images/room-before-2.jpg", "Images/room-after-2.jpg"]
+        ["images/rooms/arab-living-room-before-1.jpg", "images/rooms/arab-living-room-after-1.jpg"],
+        ["images/rooms/arab-living-room-before-2.jpg", "images/rooms/arab-living-room-after-2.jpg"]
       ];
     }
     /* resolve every room pair for the current language (../ from /en/) */
@@ -1325,8 +1325,8 @@ var HIND_STR = (HIND_LANG === "en") ? {
     "alternateName": HIND_SITE.brandEn,
     "description": descEl ? descEl.getAttribute("content") : undefined,
     "url": HIND_SITE.origin || location.origin,
-    "logo": hindAbs("Images/site/icon-512.png"),
-    "image": hindAbs("Images/site/og-image.png"),
+    "logo": hindAbs("images/icons/icon-512.png"),
+    "image": hindAbs("images/icons/og-image.png"),
     "areaServed": { "@type": "Country", "name": "Jordan" },
     "sameAs": sameAs.length ? sameAs : undefined
   });

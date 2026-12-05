@@ -9,9 +9,9 @@
     "title": "Sadu Cushion",
     "lede": "Hand-woven on the loom, from wool spun and dyed by hand, in patterns its maker inherited from her grandmother.",
     "gallery": [
-      { "src": "products/pillow/web/1.jpg", "alt": "The whole Sadu cushion with its red and orange motifs on a white ground", "width": 1200, "height": 1200 },
-      { "src": "products/pillow/web/2.jpg", "alt": "A close detail of the cushion's weave showing the spun wool", "width": 1200, "height": 1200 },
-      { "src": "products/pillow/web/3.jpg", "alt": "The cushion from the side, showing the thickness of the weave", "width": 1200, "height": 1200 }
+      { "src": "products/sadu-pillow/web/sadu-pillow-handwoven-wool-cushion.jpg", "alt": "The whole Sadu cushion with its red and orange motifs on a white ground", "width": 1200, "height": 1200 },
+      { "src": "products/sadu-pillow/web/sadu-pillow-wool-weave-detail.jpg", "alt": "A close detail of the cushion's weave showing the spun wool", "width": 1200, "height": 1200 },
+      { "src": "products/sadu-pillow/web/sadu-pillow-side-view-thickness.jpg", "alt": "The cushion from the side, showing the thickness of the weave", "width": 1200, "height": 1200 }
     ],
     "features": [
       "Fully hand-woven - no machine at any step.",
@@ -43,7 +43,7 @@
       "eyebrow": "The maker",
       "heading": "Umm Faris, from the Madaba badia.",
       "photo": {
-        "src": "products/pillow/web/maker.jpg",
+        "src": "products/sadu-pillow/web/umm-faris-sadu-weaver-at-her-loom.jpg",
         "alt": "Umm Faris sitting at her wooden loom, weaving coloured wool and smiling",
         "width": 761,
         "height": 1015
@@ -65,8 +65,8 @@
         { "text": "A modern living room, the kind sold everywhere." },
         { "text": "Then the cushions arrived.", "kicker": true, "cold": true }
       ],
-      "before": { "src": "products/pillow/web/before.jpg", "alt": "A modern living room with neutral beige cushions", "width": 1200, "height": 1200 },
-      "after": { "src": "products/pillow/web/after.jpg", "alt": "The same room, its sofa now dressed in woven Sadu cushions", "width": 1200, "height": 1200 },
+      "before": { "src": "products/sadu-pillow/web/living-room-before-sadu-pillows.jpg", "alt": "A modern living room with neutral beige cushions", "width": 1200, "height": 1200 },
+      "after": { "src": "products/sadu-pillow/web/living-room-with-sadu-pillows.jpg", "alt": "The same room, its sofa now dressed in woven Sadu cushions", "width": 1200, "height": 1200 },
       "answer": "This is how the story enters your home.",
       "caption_hint": "Drag the golden thread",
       "caption_payoff": "A few cushions gave the room its people back.",

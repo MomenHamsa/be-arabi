@@ -9,9 +9,9 @@
     "title": "وسادة السدو",
     "lede": "وسادة منسوجة يدوياً على النول، بصوفٍ مغزولٍ ومصبوغٍ باليد، وبنقوشٍ ورثتها صانعتها عن جدّتها.",
     "gallery": [
-      { "src": "products/pillow/web/1.jpg", "alt": "وسادة السدو كاملة بنقوشها الحمراء والبرتقالية على أرضية بيضاء", "width": 1200, "height": 1200 },
-      { "src": "products/pillow/web/2.jpg", "alt": "تفصيل قريب من نسيج الوسادة يُظهر غزل الصوف", "width": 1200, "height": 1200 },
-      { "src": "products/pillow/web/3.jpg", "alt": "الوسادة من زاوية جانبية تُظهر سماكة النسيج", "width": 1200, "height": 1200 }
+      { "src": "products/sadu-pillow/web/sadu-pillow-handwoven-wool-cushion.jpg", "alt": "وسادة السدو كاملة بنقوشها الحمراء والبرتقالية على أرضية بيضاء", "width": 1200, "height": 1200 },
+      { "src": "products/sadu-pillow/web/sadu-pillow-wool-weave-detail.jpg", "alt": "تفصيل قريب من نسيج الوسادة يُظهر غزل الصوف", "width": 1200, "height": 1200 },
+      { "src": "products/sadu-pillow/web/sadu-pillow-side-view-thickness.jpg", "alt": "الوسادة من زاوية جانبية تُظهر سماكة النسيج", "width": 1200, "height": 1200 }
     ],
     "features": [
       "نسجٌ يدوي كامل، لا آلة في أي خطوة.",
@@ -43,7 +43,7 @@
       "eyebrow": "الصانعة",
       "heading": "أم فارس، من بادية مادبا.",
       "photo": {
-        "src": "products/pillow/web/maker.jpg",
+        "src": "products/sadu-pillow/web/umm-faris-sadu-weaver-at-her-loom.jpg",
         "alt": "أم فارس تجلس إلى نولها الخشبي وتنسج صوفاً ملوناً وهي تبتسم",
         "width": 761,
         "height": 1015
@@ -65,8 +65,8 @@
         { "text": "غرفة جلوس حديثة كما تُباع في كل مكان." },
         { "text": "ثم دخلت الوسائد.", "kicker": true, "cold": true }
       ],
-      "before": { "src": "products/pillow/web/before.jpg", "alt": "غرفة جلوس حديثة بوسائد بيج محايدة", "width": 1200, "height": 1200 },
-      "after": { "src": "products/pillow/web/after.jpg", "alt": "الغرفة نفسها وقد فُرشت كنبتها بوسائد السدو المنسوجة", "width": 1200, "height": 1200 },
+      "before": { "src": "products/sadu-pillow/web/living-room-before-sadu-pillows.jpg", "alt": "غرفة جلوس حديثة بوسائد بيج محايدة", "width": 1200, "height": 1200 },
+      "after": { "src": "products/sadu-pillow/web/living-room-with-sadu-pillows.jpg", "alt": "الغرفة نفسها وقد فُرشت كنبتها بوسائد السدو المنسوجة", "width": 1200, "height": 1200 },
       "answer": "هكذا تدخل الحكاية بيتك.",
       "caption_hint": "اسحب الخيط الذهبي",
       "caption_payoff": "وسائد قليلة أعادت للغرفة أهلها.",
